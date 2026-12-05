@@ -137,6 +137,9 @@ body::after {
 .nav-links a:hover { color:var(--white) }
 .nav-cta { background:var(--blue)!important;color:var(--white)!important;padding:10px 20px;border-radius:2px;font-family:var(--mono)!important;font-weight:700!important;font-size:13px!important;letter-spacing:.08em;text-transform:uppercase;transition:all .3s!important }
 .nav-cta:hover { box-shadow:0 0 28px rgba(0,85,255,.5)!important;transform:translateY(-1px)!important;background:#1a6aff!important }
+/* Navbar mínima: el botón Hablemos se ve también en mobile */
+.nav-links.nav-links-solo { display:flex }
+@media (max-width: 768px) { .nav-links-solo .nav-cta { padding:8px 14px;font-size:12px!important } }
 
 /* Hamburger */
 .nav-hamburger { display:none;flex-direction:column;gap:5px;background:transparent;border:none;cursor:pointer;padding:4px;z-index:601 }

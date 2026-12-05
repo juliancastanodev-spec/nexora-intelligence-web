@@ -18,7 +18,6 @@ src/
 │   │   ├── bot-whatsapp-pyme/
 │   │   └── procesos-automatizar-hoy/
 │   ├── cursos/
-│   ├── faq/
 │   └── servicios/
 │       ├── automatizacion/
 │       ├── bots-con-ia/
@@ -27,7 +26,7 @@ src/
 │   ├── CookieBanner.tsx
 │   ├── IntroScreen.tsx (NO está en page.tsx, removido)
 │   ├── layout/
-│   │   ├── Nav.tsx                 → Shared nav con dropdown desktop + hamburger mobile
+│   │   ├── Nav.tsx                 → Navbar mínima: logo + botón HABLEMOS (sin solapas ni hamburguesa)
 │   │   ├── Footer.tsx
 │   │   └── WhatsAppButton.tsx
 │   └── sections/
@@ -76,7 +75,7 @@ src/
 - Las páginas de productos/servicios usan inline styles
 - NO usar clases Tailwind en componentes (solo @theme en globals.css)
 - Mobile breakpoint: @media (max-width: 768px)
-- Hamburger menu activo en mobile, links ocultos
+- Navbar sin hamburguesa: el botón HABLEMOS se ve también en mobile
 
 ## Contacto / CTAs
 - WhatsApp: https://wa.me/5491133409351

@@ -11,6 +11,14 @@ const nextConfig: NextConfig = {
     ],
   },
   allowedDevOrigins: ['192.168.0.14'],
+  // Productos dados de baja: si alguien entra por un link viejo, lo mandamos a la home
+  async redirects() {
+    return ['/factura-lista', '/nexora-rrhh', '/nexora-inventario', '/nexora-finanzas'].map((source) => ({
+      source,
+      destination: '/',
+      permanent: false,
+    }));
+  },
   async headers() {
     return [
       {

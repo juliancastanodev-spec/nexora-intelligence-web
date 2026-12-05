@@ -1,7 +1,25 @@
 'use client'
 import { useReveal } from '@/hooks/useReveal'
 
-const CASOS = [
+type Caso = {
+  label: string
+  title: string
+  antes: string
+  desc: string
+  url?: string
+  imgUrl?: string
+  feat: boolean
+}
+
+const CASOS: Caso[] = [
+  {
+    label: 'Construcción vial',
+    title: 'VIALVATO',
+    antes: 'La administración vivía en planillas y papeles, con la información repartida en distintos lugares.',
+    desc: 'VialApp, su sistema web de gestión administrativa, construido por módulos: acceso con Google por usuario y rol, proveedores, facturas, pagos y alertas de vencimiento. Cada etapa se pone en uso apenas está lista, y el sistema crece a medida que el negocio lo necesita.',
+    imgUrl: '/vialvato.jpg',
+    feat: true,
+  },
   {
     label: 'Estudio jurídico',
     title: 'Ortiz Alejandre Abogados',
@@ -9,7 +27,7 @@ const CASOS = [
     desc: 'Sitio institucional con arquitectura clara, carga menor a 1 segundo y formulario de contacto seguro. Hoy recibe consultas diarias desde Google.',
     url: 'https://www.ortizalejandre.com',
     imgUrl: 'https://api.microlink.io/?url=https://claudio-ortiz-abogado.vercel.app/&screenshot=true&meta=false&embed=screenshot.url',
-    feat: true,
+    feat: false,
   },
   {
     label: 'Gimnasio boutique',
@@ -39,10 +57,12 @@ export function Casos() {
             <div className="cc-title">{c.title}</div>
             <div className="cc-antes">Antes — {c.antes}</div>
             <p className="cc-desc">{c.desc}</p>
-            <div className="cc-img">
-              <img src={c.imgUrl} alt={c.title} loading="lazy" />
-              <div className="cc-img-fade" />
-            </div>
+            {c.imgUrl && (
+              <div className="cc-img">
+                <img src={c.imgUrl} alt={c.title} loading="lazy" />
+                <div className="cc-img-fade" />
+              </div>
+            )}
           </div>
         ))}
       </div>

@@ -4,11 +4,18 @@ import { useReveal } from '@/hooks/useReveal'
 
 const SERVICES = [
   {
-    name: 'Páginas web y apps',
-    desc: 'Sitios, tiendas online y sistemas a medida.',
+    name: 'Sistemas de gestión',
+    desc: 'Proveedores, pagos, cobranzas y reportes en un sistema web a medida.',
     img: '/desarrollo.png',
-    imgAlt: 'Páginas web y apps',
+    imgAlt: 'Sistemas de gestión a medida',
     href: '/servicios/desarrollo-digital',
+  },
+  {
+    name: 'Automatización y reportes',
+    desc: 'Tareas repetitivas en piloto automático y tus datos listos sin que nadie los arme.',
+    img: '/automatizacion.png',
+    imgAlt: 'Automatización de procesos y reportes',
+    href: '/servicios/automatizacion',
   },
   {
     name: 'Bots de WhatsApp',
@@ -16,34 +23,6 @@ const SERVICES = [
     img: '/bots.png',
     imgAlt: 'Bots de WhatsApp con IA',
     href: '/servicios/bots-con-ia',
-  },
-  {
-    name: 'Automatización',
-    desc: 'Tareas repetitivas en piloto automático.',
-    img: '/automatizacion.png',
-    imgAlt: 'Automatización de procesos',
-    href: '/servicios/automatizacion',
-  },
-  {
-    name: 'Reportes automáticos',
-    desc: 'Tus datos listos sin que nadie los arme.',
-    img: '/reportes.png',
-    imgAlt: 'Reportes automáticos',
-    href: '/servicios/automatizacion',
-  },
-  {
-    name: 'Soporte IT',
-    desc: 'Redes, servidores, usuarios y equipos.',
-    img: '/soporte-it.png',
-    imgAlt: 'Soporte IT',
-    href: '/servicios/soporte-it',
-  },
-  {
-    name: 'Consultoría IT',
-    desc: 'Analizamos tus procesos y te damos un plan.',
-    img: '/consultoria-it.png',
-    imgAlt: 'Consultoría IT',
-    href: '/servicios/consultoria-it',
   },
 ]
 

@@ -4,7 +4,7 @@
 - Next.js 16 / React 19 / TypeScript
 - Tailwind CSS v4 (config vía @theme en globals.css, NO tailwind.config.ts)
 - Deployed en Vercel via GitHub auto-integration
-- Repo: giulianagac-cloud/nexora-intelligence-web
+- Repo: juliancastanodev-spec/nexora-intelligence-web
 
 ## Estructura de carpetas
 src/
@@ -43,7 +43,7 @@ src/
 │       ├── Bots.tsx                → NO está en page.tsx, removido de home
 │       ├── Blog.tsx                → Exporta POSTS array (usado en /blog)
 │       ├── FAQ.tsx
-│       ├── Casos.tsx               → NO está en page.tsx, removido de home
+│       ├── Casos.tsx               → En home, después de Servicios
 │       ├── Proceso.tsx
 │       └── Contacto.tsx
 └── hooks/
@@ -52,10 +52,11 @@ src/
 ## Orden de secciones en Home (page.tsx)
 1. Hero
 2. Servicios
-3. FAQ
-4. Proceso
-5. Blog
-6. Contacto
+3. Casos
+4. FAQ
+5. Proceso
+6. Blog
+7. Contacto
 
 ## Paleta de colores (globals.css :root)
 --black:   #f0ede8   ← fondo principal (ARENA, no negro)
@@ -106,7 +107,7 @@ reportes.png, soporte-it.png, consultoria-it.png,
 blog-automatizacion.png, blog-bot.png, blog-procesos.png,
 producto-factura-lista.png, producto-rrhh.png,
 producto-inventario.png, producto-finanzas.png,
-chat-bg.svg, og-image.png, giuli.jpeg, gym.jpg
+chat-bg.svg, og-image.png, gym.jpg, vialvato.jpg
 
 ## Notas importantes
 - Tailwind v4: NO existe tailwind.config.ts

@@ -18,7 +18,6 @@ src/
 │   │   ├── que-es-automatizar/
 │   │   ├── bot-whatsapp-pyme/
 │   │   └── procesos-automatizar-hoy/
-│   ├── casos/
 │   ├── cursos/
 │   ├── faq/
 │   └── servicios/

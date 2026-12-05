@@ -9,7 +9,7 @@ const FAQS = [
   },
   {
     q: '¿Cuánto tarda una implementación?',
-    a: 'Depende del proyecto. Una automatización simple o un bot básico puede estar funcionando en 48 horas. Un sistema más complejo como Nexora RRHH o Nexora Finanzas tarda entre 1 y 3 semanas.',
+    a: 'Depende del proyecto. Una automatización simple o un bot básico puede estar funcionando en 48 horas. Un sistema de gestión más completo se construye por módulos, y cada módulo tarda entre 2 y 5 semanas.',
   },
   {
     q: '¿Qué pasa si algo falla después de la entrega?',
@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     q: '¿Trabajan solo con empresas grandes o también con emprendedores?',
-    a: 'Trabajamos con PyMEs y emprendedores principalmente. De hecho nuestros productos están diseñados para negocios que no tienen equipo de IT pero quieren operar mejor.',
+    a: 'Trabajamos con PyMEs y emprendedores principalmente. De hecho, lo que construimos está pensado para negocios que no tienen equipo de IT pero quieren operar mejor.',
   },
   {
     q: '¿Los precios son en dólares o en pesos?',

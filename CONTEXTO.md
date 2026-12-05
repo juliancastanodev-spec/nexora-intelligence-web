@@ -21,11 +21,6 @@ src/
 │   ├── casos/
 │   ├── cursos/
 │   ├── faq/
-│   ├── factura-lista/
-│   ├── nexora-rrhh/
-│   ├── nexora-inventario/
-│   ├── nexora-finanzas/
-│   ├── programadora/
 │   └── servicios/
 │       ├── automatizacion/
 │       ├── bots-con-ia/
@@ -90,12 +85,6 @@ src/
 - Email: contacto@nexoraintelligence.co
 - Demo bots: https://nexora-bots-ten.vercel.app/
 
-## Productos (landings propias)
-- /factura-lista     → Automatización de facturas PDF + AFIP
-- /nexora-rrhh       → RRHH, reclutamiento, onboarding
-- /nexora-inventario → Gestión de activos
-- /nexora-finanzas   → Dashboard financiero PyMEs
-
 ## Servicios (páginas propias)
 - /servicios/automatizacion
 - /servicios/bots-con-ia      → Tiene mockup de celular iPhone con chat-bg.svg
@@ -105,8 +94,6 @@ src/
 desarrollo.png, bots.png, automatizacion.png,
 reportes.png, soporte-it.png, consultoria-it.png,
 blog-automatizacion.png, blog-bot.png, blog-procesos.png,
-producto-factura-lista.png, producto-rrhh.png,
-producto-inventario.png, producto-finanzas.png,
 chat-bg.svg, og-image.png, gym.jpg, vialvato.jpg
 
 ## Notas importantes

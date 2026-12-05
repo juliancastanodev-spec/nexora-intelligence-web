@@ -4,12 +4,9 @@ import { useEffect, useState, useRef } from 'react'
 export function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [serviciosOpen, setServiciosOpen] = useState(false)
-  const [productosOpen, setProductosOpen] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [serviciosMobileOpen, setServiciosMobileOpen] = useState(false)
-  const [productosMobileOpen, setProductosMobileOpen] = useState(false)
   const serviciosTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
-  const productosTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50)
@@ -28,13 +25,6 @@ export function Nav() {
   }
   const closeServicios = () => {
     serviciosTimer.current = setTimeout(() => setServiciosOpen(false), 150)
-  }
-  const openProductos = () => {
-    if (productosTimer.current) clearTimeout(productosTimer.current)
-    setProductosOpen(true)
-  }
-  const closeProductos = () => {
-    productosTimer.current = setTimeout(() => setProductosOpen(false), 150)
   }
 
   const closeMenu = () => setMenuOpen(false)
@@ -61,23 +51,6 @@ export function Nav() {
                 <a href="/servicios/automatizacion" className="nav-drop-item">Automatización</a>
                 <a href="/servicios/bots-con-ia" className="nav-drop-item">Bots con IA</a>
                 <a href="/servicios/desarrollo-digital" className="nav-drop-item">Desarrollo digital</a>
-              </div>
-            )}
-          </li>
-          <li
-            className="nav-dropdown-wrap"
-            onMouseEnter={openProductos}
-            onMouseLeave={closeProductos}
-          >
-            <a href="/#servicios" className="nav-dropdown-trigger">
-              Productos <span className="nav-chevron">▾</span>
-            </a>
-            {productosOpen && (
-              <div className="nav-dropdown" onMouseEnter={openProductos} onMouseLeave={closeProductos}>
-                <a href="/factura-lista" className="nav-drop-item">Factura Lista</a>
-                <a href="/nexora-rrhh" className="nav-drop-item">Nexora RRHH</a>
-                <a href="/nexora-inventario" className="nav-drop-item">Nexora Inventario</a>
-                <a href="/nexora-finanzas" className="nav-drop-item">Nexora Finanzas</a>
               </div>
             )}
           </li>
@@ -117,24 +90,6 @@ export function Nav() {
                   <a href="/servicios/automatizacion" className="mobile-sub-item" onClick={closeMenu}>Automatización</a>
                   <a href="/servicios/bots-con-ia" className="mobile-sub-item" onClick={closeMenu}>Bots con IA</a>
                   <a href="/servicios/desarrollo-digital" className="mobile-sub-item" onClick={closeMenu}>Desarrollo digital</a>
-                </div>
-              )}
-            </div>
-
-            {/* Productos */}
-            <div className="mobile-section">
-              <button
-                className="mobile-section-btn"
-                onClick={() => setProductosMobileOpen(!productosMobileOpen)}
-              >
-                Productos <span className="nav-chevron">{productosMobileOpen ? '▴' : '▾'}</span>
-              </button>
-              {productosMobileOpen && (
-                <div className="mobile-submenu">
-                  <a href="/factura-lista" className="mobile-sub-item" onClick={closeMenu}>Factura Lista</a>
-                  <a href="/nexora-rrhh" className="mobile-sub-item" onClick={closeMenu}>Nexora RRHH</a>
-                  <a href="/nexora-inventario" className="mobile-sub-item" onClick={closeMenu}>Nexora Inventario</a>
-                  <a href="/nexora-finanzas" className="mobile-sub-item" onClick={closeMenu}>Nexora Finanzas</a>
                 </div>
               )}
             </div>

@@ -48,6 +48,22 @@ export default function CasosPage() {
       {/* CASOS */}
       <section className="pg-sec">
 
+        {/* Caso VIALVATO */}
+        <div style={{ background: 'var(--surface)', padding: '52px 48px', marginBottom: '1px' }}>
+          <div style={{ fontFamily: 'var(--mono)', fontSize: '11px', letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '16px' }}>
+            Construcción vial
+          </div>
+          <div style={{ fontFamily: 'var(--hl)', fontSize: 'clamp(20px, 2.5vw, 36px)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '-.03em', marginBottom: '16px', lineHeight: 1.1 }}>
+            VIALVATO
+          </div>
+          <div style={{ fontFamily: 'var(--mono)', fontSize: '13px', color: 'var(--muted)', borderLeft: '2px solid var(--border)', paddingLeft: '12px', marginBottom: '16px', fontStyle: 'italic', lineHeight: 1.6, maxWidth: '760px' }}>
+            Antes — La administración vivía en planillas y papeles, con la información repartida en distintos lugares.
+          </div>
+          <p style={{ fontFamily: 'var(--mono)', fontSize: '14px', color: 'var(--muted)', lineHeight: 1.8, maxWidth: '760px' }}>
+            Sistema web de gestión administrativa construido por módulos: usuarios y roles, proveedores, facturas, pagos y alertas de vencimiento. Cada etapa se pone en uso apenas está lista, y el sistema crece a medida que el negocio lo necesita.
+          </p>
+        </div>
+
         {/* Caso 1 */}
         <div className="pg-grid-2c-md" style={{ marginBottom: '1px' }}>
           <div style={{ overflow: 'hidden', position: 'relative', minHeight: '360px' }}>

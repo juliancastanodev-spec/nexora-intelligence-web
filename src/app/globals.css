@@ -347,6 +347,7 @@ body::after {
 .cc:hover { background:var(--surface2);border-color:var(--border-h) }
 .cc.feat { border-color:rgba(255,107,43,.25);background:linear-gradient(135deg,rgba(255,107,43,.04),var(--surface)) }
 .cc.feat:hover { border-color:rgba(255,107,43,.45) }
+.cases .cc.feat { grid-column:1 / -1 }
 .cc-lbl { font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-weight:600;margin-bottom:16px }
 .cc-title { font-family:var(--hl);font-size:22px;font-weight:700;line-height:1.15;letter-spacing:-.03em;margin-bottom:12px;text-transform:uppercase }
 .cc-desc { font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:24px;font-family:var(--mono) }

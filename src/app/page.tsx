@@ -2,6 +2,7 @@ import { Nav }               from '@/components/layout/Nav'
 import { Footer }            from '@/components/layout/Footer'
 import { Hero }              from '@/components/sections/Hero'
 import { Servicios }         from '@/components/sections/Servicios'
+import { Casos }             from '@/components/sections/Casos'
 import { Blog }              from '@/components/sections/Blog'
 import { FAQ }               from '@/components/sections/FAQ'
 import { Proceso }           from '@/components/sections/Proceso'
@@ -15,6 +16,7 @@ export default function Home() {
       <main>
         <Hero />
         <Servicios />
+        <Casos />
         <FAQ />
         <Proceso />
         <Blog />

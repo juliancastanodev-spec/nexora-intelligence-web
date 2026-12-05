@@ -14,16 +14,12 @@ export function Hero() {
       <div className="hero-dots" />
 
       <div style={{ position: 'relative', zIndex: 2, maxWidth: '820px' }}>
-        <a href="/cursos" className="hero-badge-new">
-          <span className="hero-badge-dot" />
-          Próximamente — Cursos de IA y automatización →
-        </a>
         <h1 className="hero-title">
-          Desarrollo digital y soporte IT a medida.
+          Ordenamos y automatizamos la administración de tu PyME.
         </h1>
         <p className="hero-sub">
-          Automatizamos los procesos que te roban tiempo para que puedas enfocarte en crecer.<br />
-          Para PyMEs y emprendedores que quieren operar mejor sin contratar más gente.
+          Sistemas de gestión a medida, automatizaciones y bots de WhatsApp.<br />
+          Para PyMEs que quieren dejar las planillas y los papeles, y operar mejor sin contratar más gente.
         </p>
         <div className="hero-actions">
           <a href="https://wa.me/5491133409351" target="_blank" rel="noopener noreferrer" className="btn-primary">

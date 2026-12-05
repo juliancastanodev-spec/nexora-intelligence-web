@@ -96,7 +96,7 @@ export default function ArticuloAutomatizar() {
 
         {/* Footer del artículo */}
         <div style={{ marginTop: '64px', paddingTop: '32px', borderTop: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
-          <a href="/blog" style={{ fontFamily: 'var(--mono)', fontSize: '13px', color: 'var(--blue)', textDecoration: 'none' }}>
+          <a href="/#blog" style={{ fontFamily: 'var(--mono)', fontSize: '13px', color: 'var(--blue)', textDecoration: 'none' }}>
             ← Volver al blog
           </a>
           <a href="https://wa.me/5491133409351" target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--mono)', fontSize: '13px', color: 'var(--muted)', textDecoration: 'none' }}>

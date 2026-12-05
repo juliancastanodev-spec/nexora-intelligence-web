@@ -54,8 +54,6 @@ export function Nav() {
               </div>
             )}
           </li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/casos">Casos</a></li>
           <li><a href="/faq">FAQ</a></li>
           <li><a href="/#contacto" className="nav-cta">HABLEMOS →</a></li>
         </ul>
@@ -94,8 +92,6 @@ export function Nav() {
               )}
             </div>
 
-            <a href="/blog" className="mobile-link" onClick={closeMenu}>Blog</a>
-            <a href="/casos" className="mobile-link" onClick={closeMenu}>Casos</a>
             <a href="/faq" className="mobile-link" onClick={closeMenu}>FAQ</a>
 
             <a href="/#contacto" className="mobile-cta" onClick={closeMenu}>

@@ -14,11 +14,9 @@ src/
 │   ├── layout.tsx                  → Metadata, fonts, GA
 │   ├── icon.svg                    → Favicon
 │   ├── blog/
-│   │   ├── page.tsx
 │   │   ├── que-es-automatizar/
 │   │   ├── bot-whatsapp-pyme/
 │   │   └── procesos-automatizar-hoy/
-│   ├── casos/
 │   ├── cursos/
 │   ├── faq/
 │   └── servicios/
@@ -36,7 +34,7 @@ src/
 │       ├── Hero.tsx
 │       ├── Servicios.tsx
 │       ├── Bots.tsx                → NO está en page.tsx, removido de home
-│       ├── Blog.tsx                → Exporta POSTS array (usado en /blog)
+│       ├── Blog.tsx                → Lista los artículos (POSTS de src/data/posts.ts); /blog redirige a /#blog
 │       ├── FAQ.tsx
 │       ├── Casos.tsx               → En home, después de Servicios
 │       ├── Proceso.tsx

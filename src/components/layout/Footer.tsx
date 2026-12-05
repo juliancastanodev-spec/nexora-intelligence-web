@@ -8,10 +8,10 @@ export function Footer() {
           NEXORA<span>_</span>Intelligence
         </div>
         <ul className="f-links">
-          <li><a href="#servicios">servicios</a></li>
+          <li><a href="/#servicios">servicios</a></li>
           <li><a href="/servicios/bots-con-ia">bots</a></li>
-          <li><a href="#casos">casos</a></li>
-          <li><a href="#contacto">contacto</a></li>
+          <li><a href="/#casos">casos</a></li>
+          <li><a href="/#contacto">contacto</a></li>
         </ul>
       </div>
       <div className="footer-stack">

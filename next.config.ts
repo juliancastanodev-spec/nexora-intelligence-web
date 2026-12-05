@@ -11,13 +11,18 @@ const nextConfig: NextConfig = {
     ],
   },
   allowedDevOrigins: ['192.168.0.14'],
-  // Productos dados de baja: si alguien entra por un link viejo, lo mandamos a la home
+  // Páginas dadas de baja: si alguien entra por un link viejo, lo mandamos a la home
   async redirects() {
-    return ['/factura-lista', '/nexora-rrhh', '/nexora-inventario', '/nexora-finanzas'].map((source) => ({
-      source,
-      destination: '/',
-      permanent: false,
-    }));
+    return [
+      ...['/factura-lista', '/nexora-rrhh', '/nexora-inventario', '/nexora-finanzas'].map((source) => ({
+        source,
+        destination: '/',
+        permanent: false,
+      })),
+      // Los casos y el blog ahora viven en la home (los artículos /blog/... siguen existiendo)
+      { source: '/casos', destination: '/#casos', permanent: false },
+      { source: '/blog', destination: '/#blog', permanent: false },
+    ];
   },
   async headers() {
     return [

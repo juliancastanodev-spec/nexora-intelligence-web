@@ -19,8 +19,9 @@ const nextConfig: NextConfig = {
         destination: '/',
         permanent: false,
       })),
-      // Los casos ahora viven en la home
+      // Los casos y el blog ahora viven en la home (los artículos /blog/... siguen existiendo)
       { source: '/casos', destination: '/#casos', permanent: false },
+      { source: '/blog', destination: '/#blog', permanent: false },
     ];
   },
   async headers() {

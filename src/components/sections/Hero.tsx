@@ -15,7 +15,7 @@ export function Hero() {
 
       <div style={{ position: 'relative', zIndex: 2, maxWidth: '820px' }}>
         <h1 className="hero-title">
-          Ordenamos y automatizamos la administración de tu PyME.
+          Ordenamos la administración de tu PyME.
         </h1>
         <p className="hero-sub">
           Sistemas de gestión a medida, automatizaciones y bots de WhatsApp.<br />

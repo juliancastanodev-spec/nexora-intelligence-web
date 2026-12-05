@@ -81,7 +81,6 @@ export function Nav() {
               </div>
             )}
           </li>
-          <li><a href="/cursos">Cursos</a></li>
           <li><a href="/blog">Blog</a></li>
           <li><a href="/casos">Casos</a></li>
           <li><a href="/faq">FAQ</a></li>
@@ -140,7 +139,6 @@ export function Nav() {
               )}
             </div>
 
-            <a href="/cursos" className="mobile-link" onClick={closeMenu}>Cursos</a>
             <a href="/blog" className="mobile-link" onClick={closeMenu}>Blog</a>
             <a href="/casos" className="mobile-link" onClick={closeMenu}>Casos</a>
             <a href="/faq" className="mobile-link" onClick={closeMenu}>FAQ</a>

@@ -16,7 +16,8 @@ const CASOS: Caso[] = [
     label: 'Construcción vial',
     title: 'VIALVATO',
     antes: 'La administración vivía en planillas y papeles, con la información repartida en distintos lugares.',
-    desc: 'Sistema web de gestión administrativa construido por módulos: usuarios y roles, proveedores, facturas, pagos y alertas de vencimiento. Cada etapa se pone en uso apenas está lista, y el sistema crece a medida que el negocio lo necesita.',
+    desc: 'VialApp, su sistema web de gestión administrativa, construido por módulos: acceso con Google por usuario y rol, proveedores, facturas, pagos y alertas de vencimiento. Cada etapa se pone en uso apenas está lista, y el sistema crece a medida que el negocio lo necesita.',
+    imgUrl: '/vialvato.jpg',
     feat: true,
   },
   {

@@ -107,7 +107,7 @@ reportes.png, soporte-it.png, consultoria-it.png,
 blog-automatizacion.png, blog-bot.png, blog-procesos.png,
 producto-factura-lista.png, producto-rrhh.png,
 producto-inventario.png, producto-finanzas.png,
-chat-bg.svg, og-image.png, gym.jpg
+chat-bg.svg, og-image.png, gym.jpg, vialvato.jpg
 
 ## Notas importantes
 - Tailwind v4: NO existe tailwind.config.ts

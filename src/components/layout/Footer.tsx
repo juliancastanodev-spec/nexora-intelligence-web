@@ -9,7 +9,7 @@ export function Footer() {
         </div>
         <ul className="f-links">
           <li><a href="#servicios">servicios</a></li>
-          <li><a href="#bots">bots</a></li>
+          <li><a href="/servicios/bots-con-ia">bots</a></li>
           <li><a href="#casos">casos</a></li>
           <li><a href="#contacto">contacto</a></li>
         </ul>
